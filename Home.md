@@ -229,8 +229,7 @@
 
 |  | Linux X86\_64 (Ubuntu 16.04.5) | ARM\_V7 | MacOS  |
 | --- | --- | --- | --- |
-| v2.0 | [点击下载](aaa) | [点击下载](asdf) | [点击下载](aa) |
-| v1.0 | 点击下载 | [点击下载](asdf) | [点击下载](bbbb) |
+| v2.0 | [点击下载](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Ubuntu%E7%89%88/RemoteAccessTerminal_Ubuntu_64_20181202.tar.gz) | 点击下载 | [点击下载](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/MacOS%E7%89%88/RemoteAccessTerminal_Macos_20181202.tar.gz) |
 
 以下以Ubuntu 版本为例，展示如何使用二进制包。
 ### <a name="ozvakz"></a>1.2.1 安装方法
@@ -590,7 +589,7 @@ SFTP协议，详细请参考: [https://www.ssh.com/ssh/sftp/](https://www.ssh.co
 ### <a name="w7ychi"></a>3.3.2 为何访问本地端口失败?
 本地端口可能是变化的，每次开启都不一样，需要确认端口号正确。
 
-## 4. 联系我们
+## <a name="ot55xc"></a>4. 联系我们
 如果以上解决不了您碰到的问题，欢迎通过以下途径向我们反馈:
 钉钉群搜索: 23115744 
 
