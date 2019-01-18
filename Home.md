@@ -7,15 +7,31 @@
 1. 为实现内网穿透，传统手段是部署VPN或者使用类似花生壳类似路由器功能，现在只需要设备侧集成本软件就能免费且稳定的远程访问到设备上的系统服务。
 
 # [](https://github.com/alibaba/iot_remote_access/wiki#%E4%BA%A7%E5%93%81%E6%9E%B6%E6%9E%84)产品架构
-本产品是阿里云物联网平台**数据上云通道**独立通道**(WebSocket)与阿里云打通提供设备远程运维能力。<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/209889/1547776987787-cb309350-40e8-4aef-8fad-911fd5cfa7b0.png#align=left&display=inline&height=434&linkTarget=_blank&name=image.png&originHeight=868&originWidth=1494&size=154910&width=747)
+本产品是阿里云物联网平台**数据上云通道**独立通道**(WebSocket)与阿里云打通提供设备远程运维能力。<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/209889/1547780489349-920ecb2a-9dc8-4284-9c95-30b12939017d.png#align=left&display=inline&height=451&linkTarget=_blank&name=image.png&originHeight=902&originWidth=1478&size=153971&width=739)
 > 需要注意以下几点:
-> 1. 建议将本功能作为一个独立**进程**部署在设备上，这样才能保证真正的通道独立。
+> 1. 建议将本功能作为一个**独立进程**部署在设备上，这样才能保证真正的通道独立。
+1. 阿里云物联网平台数据通道不限于MQTT协议，也可以使用CoAP/HTTP等多种协议。详细介绍请参考: [设备多协议链接](https://help.aliyun.com/document_detail/30540.html) 。
+1. LInk IoT Edge 开源版本并未整合数据通道，开发者可以根据实际情况，选择适合自己的多语言SDK(C/Android/NodeJS/Java/Python/IOS)完成数据上云，详细介绍请参考: [设备端SDK](https://help.aliyun.com/document_detail/42648.html) 。
+1. 为便于嵌入式设备集成，我们也clone了一份[物联网套件c版本SDK](https://github.com/aliyun/iotkit-embedded)并集成了本软件，开发者也可以选择基于[此版本](https://github.com/xiaowenhuyuehu/iotkit-embedded)进行一键编译。
 
 # [](https://github.com/alibaba/iot_remote_access/wiki#%E4%B8%9A%E5%8A%A1%E6%9E%B6%E6%9E%84)业务架构
-本产品支持B/S,C/S两种方式。<br />![](https://cdn.nlark.com/yuque/0/2019/png/209889/1547775440277-c3d3bab4-49c6-4bb5-acce-90616c218ee7.png#align=left&display=inline&height=722&linkTarget=_blank&originHeight=966&originWidth=998&size=0&width=746)
-> 需要注意以下几点:
-> 1. 本软件默认情况下没有集成[阿里云物联网套件](https://github.com/aliyun/iotkit-embedded)，如果开发者需要数据上云，请自行选择需要集成的[多语言套件SDK](https://help.aliyun.com/product/93051.html)。
-1. 为便于嵌入式设备集成，我们也clone了一份[物联网套件c版本SDK](https://github.com/aliyun/iotkit-embedded)并集成了本软件，开发者也可以选择基于[LinkEdge Lite版本](https:)进行一键编译。
+
+当前我们提供 2 种方式远程访问设备服务，两种方式各有优劣，对比如下:
+
+| 对比项 | 浏览器方式 | 客户端方式 |
+| --- | --- | --- |
+| 支持的设备服务类型 | SSH, SFTP, HTTP | SSH, SFTP, HTTP, FTP, ADB, 远程桌面等 |
+| 支持的用户操作系统 | Windows/Mac/Linux/Android/IOS 等安装浏览器即可 | Windows/Mac/Ubuntu  |
+| 阿里云账户体系 | 用户名+密码 | AccessKey+AccessSecret |
+| 创建的设备类型 | 边缘计算网关并创建边缘实例 | 网关或设备，具备三元组即可 |
+
+> 一些概念: 
+> 1. AccessKey/AccessSecret的详细介绍: [阿里云访问控制](https://help.aliyun.com/document_detail/28637.html) 。
+1. 三元组的详细介绍:  [阿里云物联网平台设备证书](https://help.aliyun.com/document_detail/73729.html) 。
+
+
+业务架构图:<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/209889/1547781811841-968fd52b-1037-4463-870c-86b2d64d8d06.png#align=left&display=inline&height=685&linkTarget=_blank&name=image.png&originHeight=1370&originWidth=1918&size=568008&width=959)
+
 
 # [](https://github.com/alibaba/iot_remote_access/wiki#%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)快速入门
 只需要3分钟，即可快速体验本功能。详见: [阿里云IoT远程访问3分钟快速入门](https://github.com/alibaba/iot_remote_access/wiki/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE3%E5%88%86%E9%92%9F%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
