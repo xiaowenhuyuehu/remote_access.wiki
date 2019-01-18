@@ -7,7 +7,7 @@
 1. 为实现内网穿透，传统手段是部署VPN或者使用类似花生壳类似路由器功能，现在只需要设备侧集成本软件就能免费且稳定的远程访问到设备上的系统服务。
 
 # [](https://github.com/alibaba/iot_remote_access/wiki#%E4%BA%A7%E5%93%81%E6%9E%B6%E6%9E%84)产品架构
-本产品是阿里云物联网平台**数据上云通道**独立通道**(WebSocket)与阿里云打通提供设备远程运维能力。<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/209889/1547791482741-2109dcf7-b30d-4eab-9e9d-83576e292360.png#align=left&display=inline&height=430&linkTarget=_blank&name=image.png&originHeight=860&originWidth=1504&size=148347&width=752)
+本产品是阿里云物联网平台**数据上云通道**独立通道(WebSocket)与阿里云打通提供设备远程运维能力。<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/209889/1547791482741-2109dcf7-b30d-4eab-9e9d-83576e292360.png#align=left&display=inline&height=430&linkTarget=_blank&name=image.png&originHeight=860&originWidth=1504&size=148347&width=752)
 > 需要注意以下几点:
 > 1. 建议将本功能作为一个**独立进程**部署在设备上，这样才能保证真正的通道独立。
 1. 阿里云物联网平台数据通道不限于MQTT协议，也可以使用CoAP/HTTP等多种协议。详细介绍请参考: [设备多协议链接](https://help.aliyun.com/document_detail/30540.html) 。
