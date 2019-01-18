@@ -34,79 +34,56 @@
 
 
 # [](https://github.com/alibaba/iot_remote_access/wiki#%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)快速入门
-只需要3分钟，即可快速体验本功能。详见: [阿里云IoT远程访问3分钟快速入门](https://github.com/alibaba/iot_remote_access/wiki/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE3%E5%88%86%E9%92%9F%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
+只需要3分钟，即可在Ubuntu/Mac上快速体验本功能。详见: [阿里云IoT远程访问3分钟快速入门](https://github.com/alibaba/iot_remote_access/wiki/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE3%E5%88%86%E9%92%9F%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
 # [](https://github.com/alibaba/iot_remote_access/wiki#%E8%BD%AF%E4%BB%B6%E4%B8%8B%E8%BD%BD)软件下载
-我们提供的软件根据运行环境的不同分为两类，一类是运行在**待提供远程服务**开发者的PC**机上。
 ## [](https://github.com/alibaba/iot_remote_access/wiki#%E8%AE%BE%E5%A4%87%E4%BE%A7)设备侧
-为降低开发者的集成成本，我们提供了常用平台的二进制版本，用户下载后，直接拷贝到板子上，即可运行。对于当前尚未支持的平台，需要开发者基于[源码](https://github.com/alibaba/iot_remote_access)，自行移植。
+为降低开发者的集成成本，我们提供了常用平台的二进制版本，用户下载后，按照部署手册即可快速安装。对于当前尚未支持的平台，需要开发者基于[源码](https://github.com/alibaba/iot_remote_access)，自行移植。
 
-| Linux(包括Android) | Windows | MacOS |
+| 操作系统 | 下载链接 | 部署手册 |
 | --- | --- | --- |
-| [ARM V7 软浮点](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/arm-linux-gnueabi/iot-edge-lite-armv7.tar.gz) | [Win7以上 32位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win32.zip) | [OSX 10.10以上](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%84%9A%E6%9C%AC/iot_gateway_start_lite.sh) |
-| [ARM V7 硬浮点](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/arm-linux-gnueabihf/iot-edge-lite-armv7-hf.tar.gz) | [Win7以上 64位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win64.zip) |  |
-| [ARM V8](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/aarch64-linux-gnu/iot-edge-lite-aarch64.tar.gz) |  |  |
-| [X64 64位](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/x86-64-linux-gnu/iot-edge-lite-x86-64.tar.gz) |  |  |
+| <br /><br /><br />Linux/Android | [ARM v7 软浮点](http://link-iot-edge-packet.oss-cn-shanghai.aliyuncs.com/arm-linux-gnueabi/link-iot-edge-lite-armv7-v1.8.1.tar.gz?spm=a2c4g.11186623.2.16.1e612940D96jT8&file=link-iot-edge-lite-armv7-v1.8.1.tar.gz) | [链接](https://aaa) |
+|  | [ARM v7 硬浮点](http://link-iot-edge-packet.oss-cn-shanghai.aliyuncs.com/arm-linux-gnueabihf/link-iot-edge-lite-armv7-hf-v1.8.1.tar.gz?spm=a2c4g.11186623.2.17.1e612940D96jT8&file=link-iot-edge-lite-armv7-hf-v1.8.1.tar.gz) | [链接](https://aaa) |
+|  | [ARM v8](http://link-iot-edge-packet.oss-cn-shanghai.aliyuncs.com/aarch64-linux-gnu/link-iot-edge-lite-aarch64-v1.8.1.tar.gz?spm=a2c4g.11186623.2.18.1e612940D96jT8&file=link-iot-edge-lite-aarch64-v1.8.1.tar.gz) | [链接](https://aaa) |
+|  | [X86 64 位](http://link-iot-edge-packet.oss-cn-shanghai.aliyuncs.com/x86-64-linux-gnu/link-iot-edge-lite-x86-64-v1.8.1.tar.gz?spm=a2c4g.11186623.2.19.1e612940D96jT8&file=link-iot-edge-lite-x86-64-v1.8.1.tar.gz) | [链接](https://aaa) |
+| <br /><br />Windows | [Win7 以上 32 位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win32.zip?spm=a2c4g.11186623.2.21.1e612940D96jT8&file=RemoteAccessDaemon_Win32.zip) | [链接](https://aaa) |
+|  | [Win7 以上 64 位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win64.zip?spm=a2c4g.11186623.2.20.1e612940D96jT8&file=RemoteAccessDaemon_Win64.zip) | [链接](https://aaa) |
+| MacOS | [OSX 10.10以上](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%84%9A%E6%9C%AC/iot_gateway_start_lite.sh?spm=a2c4g.11186623.2.22.1e612940D96jT8&file=iot_gateway_start_lite.sh) | [链接](https://aaa) |
 
 > 一些说明
-> 1. 上表会持续更新，默认是最新版本。
-1. 如果需要支持新平台，请在github上提issue。
-1. 二进制版本不支持用户自定义裁剪，如果需要个性化配置，请参考移植指南。
-1. 二进制软件包使用指南，请参考: [二进制软件包使用指南](https:)
-1. [阿里云远程连接和远程文件管理功能](https://help.aliyun.com/document_detail/99135.html)依赖设备上的SSH服务，请确保设备的loop 127.0.0.1端口可访问，且开启了SSH服务，如果监听端口不是22，需要手动修改remote_terminal.json的listen_port端口。
+> 1. 上表会不定期更新，默认是最新版本。
+1. 二进制版本不支持用户自定义裁剪，如果需要个性化配置，请参考源码编译指南。
 
 ## [](https://github.com/alibaba/iot_remote_access/wiki#%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B)远程访问助手
 远程访问助手是为了让开发者在个人PC上访问诸如远程桌面，远程ADB，远程Telnet，远程FTP等当前浏览器上尚不支持的设备服务。详细用户请参考: [远程访问助手使用手册](https://github.com/alibaba/iot_remote_access/wiki/%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)
 
-| Linux | Windows | MacOS |
+| 操作系统 | 下载链接 | 使用手册 |
 | --- | --- | --- |
-| [Ubuntu 64位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Ubuntu%E7%89%88%E6%9C%AC/iotx_ssh_agent_linux64) | [~~Win7以上 32位~~](http:) | [OSX 10.10以上](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Mac%E7%89%88%E6%9C%AC/%E7%B2%BE%E7%AE%80%E7%89%88/RemoteDebugAssistent_Simple.dmg) |
-| [Ubuntu 32位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Ubuntu%E7%89%88%E6%9C%AC/iotx_ssh_agent_linux32) | [Win7以上 64位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Windows%E7%89%88%E6%9C%AC/%E7%B2%BE%E7%AE%80%E7%89%88/RemoteAccessAssistant_Win64.zip) |  |
-| [CentOS 64位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Ubuntu%E7%89%88%E6%9C%AC/iotx_ssh_agent_linux64) |  |  |
-| [CentOS 32位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Ubuntu%E7%89%88%E6%9C%AC/iotx_ssh_agent_linux32) |  |  |
+| <br /><br /><br />Linux(Ubuntu/CentOS) | [X86 32位命令行版](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Ubuntu%E7%89%88%E6%9C%AC/iotx_ssh_agent_linux32) | [链接](https://aaa) |
+|  | [X86 64位命令行版](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Ubuntu%E7%89%88%E6%9C%AC/iotx_ssh_agent_linux64) | [链接](https://aaa) |
+|  | [X86 32位图形界面版](https://a) | [链接](https://aaa) |
+|  | [X86 64位图形界面版](https://aaa) | [链接](https://aaa) |
+| Windows | [Win7 以上64位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Windows%E7%89%88%E6%9C%AC/%E7%B2%BE%E7%AE%80%E7%89%88/RemoteAccessAssistant_Win64.zip) | [链接](https://aaa) |
+| MacOS | [OSX 10.10以上](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Mac%E7%89%88%E6%9C%AC/%E7%B2%BE%E7%AE%80%E7%89%88/RemoteDebugAssistent_Simple.dmg) | [链接](https://aaa) |
 
 > 注意:
-> 1. Linux版本的远程访问助手，暂时不支持图形化界面操作，命令行启动方式如下:`./iotx_ssh_agent_linux64 -productKey a10nb2Uwq9b -deviceName ecd8508 -domain iot.cn-shanghai.aliyuncs.com -accessKey aaaa -accessSecret bbb -servicePort 22` 开发者需要根据实际情况，修改productKey/deviceName/accessKey/accessSecret/servicePort的值。
-1. 远程访问助手版本预计每月迭代一次，可能存在向下兼容性问题，建议关注本页面，保持版本更新。
+> 1. 上表会不定期更新，默认是最新版本。
 
-# [](https://github.com/alibaba/iot_remote_access/wiki#%E7%A7%BB%E6%A4%8D%E6%8C%87%E5%8D%97)移植指南
-请参考: [howto-cross-compile.md](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-cross-compile.md)
-# [](https://github.com/alibaba/iot_remote_access/wiki#faq)FAQ
-## [](https://github.com/alibaba/iot_remote_access/wiki#%E7%BC%96%E8%AF%91%E7%9B%B8%E5%85%B3)编译相关
-* 如何裁剪内存空间?
-> 内存分配主要在这个文件: `https://github.com/alibaba/iot_remote_access/blob/master/src/core/remote_terminal.c#L356`
-
-* 能否将libopenssl替换成libmbedtls?
-> 不行。因系统依赖的nopoll暂时不支持libmbedtls。
-
-* 依赖哪些第三方库?
-> nopoll/openssl
-
-* 依赖哪些系统服务?
-> 根据设备需要提供的远程访问服务的不同，比如设备提供SSH远程访问能力，那就需要开启SSH服务。
-
-* 编译碰到问题怎么办?
-> 其实主要是第三方库的编译，建议参考[ARM 交叉编译](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-cross-compile.md)
-
-## [](https://github.com/alibaba/iot_remote_access/wiki#%E4%BA%A7%E5%93%81%E7%9B%B8%E5%85%B3)产品相关
-* 是否只能在阿里云ECS上运行远程服务?
-> 不是。无平台要求，用户可以直接下载二进制版本，或者源码编译适配更多平台。
-
-* 是否支持Android平台?
-> 支持。目前提供arm v7/v8两种版本，不过需要root权限。
-
-* 是否支持Windows平台?
-> 支持。可以直接下载x86/x64两种版本的可执行文件。
-
-* 浏览器方案里是否会增加对Telnet的支持?
-> 正在规划。
-
-* 浏览器方案里是否会增加对Http服务的支持?
-> 正在规划。
-
-* 是否支持远程访问自定义服务?
-> 建议开发者通过远程访问助手来实现。
-
-## [](https://github.com/alibaba/iot_remote_access/wiki#%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B%E7%9B%B8%E5%85%B3)远程访问助手相关
-* 能否支持同时对多个设备远程访问？
-> 暂时不支持。用户可以通过应用多开的方式实现。
-
+# [](https://github.com/alibaba/iot_remote_access/wiki#%E7%A7%BB%E6%A4%8D%E6%8C%87%E5%8D%97)源码编译指南
+## [ARM Linux 交叉编译](https://aa)
+## [MIPS Linux 交叉编译](https://aa)
+## [X86 Linux 编译](https://aa)
+## [MacOS编译](https://aa)
+# 常见问题
+## [软件包相关](https://aa)
+## [源码编译相关]()
+## [设备数据上云相关](https://aa)
+## [兼容性自测相关]()
+## [收费相关]()
+# 最佳实践
+## [Linux远程SSH连接及远程文件文件管理](https://github.com/xiaowenhuyuehu/remote_access/wiki/)
+## [Linux远程Telnet登录](https://github.com/xiaowenhuyuehu/remote_access/wiki/)
+## [Windows远程桌面访问](https://github.com/xiaowenhuyuehu/remote_access/wiki/)
+## [Android远程ADB调试](https://github.com/xiaowenhuyuehu/remote_access/wiki/)
+## [MacOS远程桌面连接](https://github.com/xiaowenhuyuehu/remote_access/wiki/)
+## [4G工业路由器远程Web服务](https://github.com/xiaowenhuyuehu/remote_access/wiki/)
+## [Linux 内网穿透反向隧道](https://github.com/xiaowenhuyuehu/remote_access/wiki/)
