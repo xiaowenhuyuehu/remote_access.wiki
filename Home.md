@@ -1,13 +1,13 @@
 # 产品介绍
 
-远程访问是阿里云物联网平台边缘计算对外提供的子功能(即**Link IoT Edge Lite**版本)，可以帮助开发者跨公网访问设备的服务，而不需要设备具备公网独立IP。
+远程访问是阿里云物联网平台对外提供的子功能(即**Link IoT Edge Lite**跨公网**设备上运行的服务**，而不需要设备具备公网独立IP。比如设备部署在杭州，使用4G SIM卡上网，我们借助本软件可以在上海远程SSH登录到设备上。
 > 几个典型场景:
 > 1. 如果网络正常，MQTT数据链路出现异常(比如设备离线/消息上报丢失等)，开发者可以基于本功能远程SSH登陆到设备上，便于分析故障原因。
 1. 假如项目在A城市完成交付，开发者在B城市可以远程SSH/Telnet登陆到设备上进行后期运维，降低出差成本。
 1. 为实现内网穿透，传统手段是部署VPN或者使用类似花生壳类似路由器功能，现在只需要设备侧集成本软件就能免费且稳定的远程访问到设备上的系统服务。
 
 # [](https://github.com/alibaba/iot_remote_access/wiki#%E4%BA%A7%E5%93%81%E6%9E%B6%E6%9E%84)产品架构
-本产品是阿里云物联网平台数据上云通道(MQTT)的有力补充，使用另外一条**独立通道**(WebSocket)与阿里云打通提供设备远程运维能力。<br />![](https://cdn.nlark.com/yuque/0/2019/png/209889/1547775444103-e18961dc-2ec5-4cb0-86d4-1692d8affd0e.png#align=left&display=inline&height=501&linkTarget=_blank&originHeight=590&originWidth=878&size=0&width=746)
+本产品是阿里云物联网平台**数据上云通道**独立通道**(WebSocket)与阿里云打通提供设备远程运维能力。<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/209889/1547776987787-cb309350-40e8-4aef-8fad-911fd5cfa7b0.png#align=left&display=inline&height=434&linkTarget=_blank&name=image.png&originHeight=868&originWidth=1494&size=154910&width=747)
 > 需要注意以下几点:
 > 1. 建议将本功能作为一个独立**进程**部署在设备上，这样才能保证真正的通道独立。
 
